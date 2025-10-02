@@ -1,0 +1,30 @@
+{% extends './sidebar.html' %}
+
+{% block title %}Estadisticas{% endblock %}
+
+{% block content %}
+<br></br>
+<div class="table-responsive-sm">
+    <table id="example1" class="table table-bordered table-striped" style="width: 100%">
+        <thead>
+            <tr class="text-center fw-bold"
+                style="background-color: #55bac9;">
+                <td class="text-center">FECHA</td>
+                <td class="text-center">TOTAL INGRESOS</td>
+            </tr>
+        </thead>
+        <tbody>
+            {% for resultado in ingresos %}
+            <tr class="text-center">
+                <td class="text-left">{{(resultado.fecha)}}</td>
+                <td>
+                    <span class="badge rounded-pill bg-warning"
+                        style="color: black;">{{(resultado.total_ingresos)}}</span>
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    <button id="export-btn1" class="w-10 btn btn-lg btn-success mb-2 fw-bald shadow-lg" data-bs-dismiss="btn-success" aria-label="btn-success">Excel</button>
+</div>
+{% endblock %}

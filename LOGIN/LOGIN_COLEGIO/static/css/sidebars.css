@@ -1,0 +1,28 @@
+.user-info {
+    position: fixed;
+    bottom: 30px;   
+    left: 20px;    
+    z-index: 1050; 
+}
+
+.menusidebar {
+    text-align: left;
+    position :fixed;  
+    z-index: 1050; 
+}
+
+.btn-custom {
+background-color: #142941;
+color: #ffffff;
+border: none;
+}
+
+.btn-custom:hover {
+background-color: #69ead4;
+color: #000000;
+border: none;
+}
+
+.nav-link {
+    justify-content: center !important;
+}
